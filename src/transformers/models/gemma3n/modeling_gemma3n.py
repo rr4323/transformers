@@ -1966,7 +1966,7 @@ class Gemma3nModel(Gemma3nPreTrainedModel):
         input_ids: torch.LongTensor,
         inputs_embeds: torch.FloatTensor,
         image_features: torch.FloatTensor,
-        audio_features: torch.FloatTensor,
+        audio_features: torch.FloatTensor = None,
     ):
         """
         Obtains multimodal placeholdr mask from `input_ids` or `inputs_embeds`, and checks that the placeholder token count is
